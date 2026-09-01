@@ -3,11 +3,11 @@
 An AI-powered healthcare platform that detects pneumonia using chest X-rays, provides a chatbot for patient queries, and enables online doctor consultations. Designed to support early diagnosis and improve patient engagement.
 
 ## Features
-- Pneumonia detection using Deep Learning on chest X-rays
-- AI chatbot for patient queries and guidance
-- Online doctor consultation and appointment scheduling
-- User-friendly web interface
-- Secure storage of patient data and reports
+. Pneumonia detection using Deep Learning on chest X-rays
+. AI chatbot for patient queries and guidance
+. Online doctor consultation and appointment scheduling
+. User-friendly web interface
+. Secure storage of patient data and reports
 
 ## Tech Stack
 - Backend: Python, Django / Flask
